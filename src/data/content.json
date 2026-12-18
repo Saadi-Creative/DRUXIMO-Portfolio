@@ -1,0 +1,166 @@
+{
+  "profile": {
+    "name": "DRUXIMO",
+    "title": "Talking-Head & Short-Form Video Editor",
+    "location": "Based in Pakistan",
+    "experienceYears": 6,
+    "experienceStarted": 2020,
+    "headshot": null,
+    "email": "druxity@gmail.com",
+    "availability": null,
+    "software": ["Adobe Premiere Pro", "DaVinci Resolve", "Photoshop"]
+  },
+  "hero": {
+    "headline": "Talking-head edits that keep people watching.",
+    "description": "I'm Druximo. I turn raw creator footage into retention-first videos, built around pacing, captions, and the small decisions that lift watch time.",
+    "primaryCta": "Start a project",
+    "secondaryCta": "Watch the reel",
+    "sample": true,
+    "audioAvailable": false,
+    "poster": "/posters/7732814.webp",
+    "video": "/media/talking-head-demo.mp4"
+  },
+  "showreel": {
+    "video": "/media/showreel-demo.mp4",
+    "poster": "/posters/showreel-demo.jpg",
+    "caption": "Silent spec reel using licensed Pexels footage. This is demo material, not client work."
+  },
+  "projects": [
+    {
+      "slug": "talking-head-visual-demo",
+      "name": "Talking-head visual demo",
+      "format": "Long-form",
+      "video": "/media/talking-head-demo.mp4",
+      "poster": "/posters/7732814.webp",
+      "previewVideo": "/media/talking-head-demo.mp4",
+      "role": "Spec edit using licensed stock footage",
+      "edited": null,
+      "objective": "Demonstrates framing and color treatment only; no client outcomes are represented.",
+      "result": null,
+      "software": [],
+      "techniques": ["Framing", "Color treatment"],
+      "year": null,
+      "client": null,
+      "sample": true,
+      "source": "Pexels stock video #7732814",
+      "creator": null,
+      "license": "Pexels License"
+    },
+    {
+      "slug": "creator-vertical-demo",
+      "name": "Creator vertical demo",
+      "format": "Short-form",
+      "video": "/media/reel-creator-demo.mp4",
+      "poster": "/posters/4820881.webp",
+      "previewVideo": "/media/reel-creator-demo.mp4",
+      "role": "Spec edit using licensed stock footage",
+      "edited": null,
+      "objective": "Demonstrates a vertical crop and color treatment only; no client outcomes are represented.",
+      "result": null,
+      "software": [],
+      "techniques": ["Vertical framing", "Color treatment"],
+      "year": null,
+      "client": null,
+      "sample": true,
+      "source": "Pexels stock video #4820881",
+      "creator": null,
+      "license": "Pexels License"
+    }
+  ],
+  "reels": [
+    {
+      "slug": "talking-head-vertical-demo",
+      "name": "Talking-head vertical demo",
+      "video": "/media/reel-talking-head-demo.mp4",
+      "poster": "/posters/reel-talking-head-demo.jpg",
+      "format": "9:16",
+      "sample": true,
+      "source": "Pexels stock video #7732814",
+      "creator": null,
+      "license": "Pexels License"
+    },
+    {
+      "slug": "creator-vertical-demo",
+      "name": "Creator vertical demo",
+      "video": "/media/reel-creator-demo.mp4",
+      "poster": "/posters/reel-creator-demo.jpg",
+      "format": "9:16",
+      "sample": true,
+      "source": "Pexels stock video #4820881",
+      "creator": null,
+      "license": "Pexels License"
+    }
+  ],
+  "caseStudy": {
+    "rawVideo": "/media/creator-demo.mp4",
+    "finalVideo": "/media/creator-grade-demo.mp4",
+    "objective": "Illustrative color-treatment comparison using licensed stock footage, not a client case study.",
+    "timeline": [],
+    "explanation": "The source clip is the same on both sides; the final side shows a demo grade only."
+  },
+  "services": [
+    { "title": "YouTube video editing", "description": "Structured talking-head edits for long-form YouTube videos." },
+    { "title": "Short-form editing", "description": "Retention-focused edits for Reels, Shorts, and TikTok." },
+    { "title": "Talking-head editing", "description": "Clear, engaging editing built around direct-to-camera delivery." },
+    { "title": "Social media editing", "description": "Platform-ready video editing for creator and brand channels." },
+    { "title": "Color grading", "description": "Consistent, polished color treatment." },
+    { "title": "Sound design", "description": "Balanced dialogue, sound effects, and intentional audio detail." },
+    { "title": "Captions and subtitles", "description": "Readable captions and subtitles for clearer delivery." },
+    { "title": "B-roll editing", "description": "Relevant supporting footage placed to strengthen the story." },
+    { "title": "Storytelling and pacing", "description": "Thoughtful structure and pacing that keep viewers engaged." }
+  ],
+  "process": [
+    { "title": "Share your footage", "description": "Share the raw footage, references, and project requirements." },
+    { "title": "Editing and storytelling", "description": "Druximo structures the content, improves pacing, and creates a polished edit." },
+    { "title": "Review and refinement", "description": "Review the edit and provide focused feedback." },
+    { "title": "Final delivery", "description": "Receive the completed video in the agreed format." }
+  ],
+  "audiences": [
+    { "name": "Content creators", "description": "Platform-ready video editing for creator and brand channels." },
+    { "name": "YouTubers", "description": "Structured talking-head edits for long-form YouTube videos." },
+    { "name": "Personal brands", "description": "Clear, engaging editing built around direct-to-camera delivery." }
+  ],
+  "clients": [],
+  "testimonials": [
+    {
+      "name": "Mohammed Al-Farsi",
+      "location": "UAE",
+      "context": "YouTube Editing",
+      "quote": "Great attention to detail. The pacing, transitions, and overall quality made a real difference to the videos."
+    },
+    {
+      "name": "James Mitchell",
+      "location": "United Kingdom",
+      "context": "Talking-Head Videos",
+      "quote": "Very smooth experience from start to finish. He understood the vision and delivered a polished final video."
+    },
+    {
+      "name": "Omar Hassan",
+      "location": "Saudi Arabia",
+      "context": "Video Editing",
+      "quote": "Professional work, clear communication, and excellent editing quality. Would definitely recommend his work."
+    },
+    {
+      "name": "Daniel Carter",
+      "location": "United States",
+      "context": "Content Editing",
+      "quote": "The editing was clean and engaging. Every detail felt intentional, and the final result exceeded my expectations."
+    }
+  ],
+  "metrics": [],
+  "socialLinks": {},
+  "contact": {
+    "formEndpoint": null,
+    "calendarUrl": null,
+    "email": "druxity@gmail.com",
+    "expectedResponseTime": "Within 6 hours",
+    "turnaroundPolicy": "Turnaround time is discussed and agreed individually based on the project requirements, complexity, video length, and scope.",
+    "analytics": { "provider": null, "domain": null }
+  },
+  "seo": {
+    "title": "Druximo — Talking-Head Video Editor for YouTube & Shorts",
+    "description": "Professional talking-head and short-form video editing for creators, YouTubers, and personal brands.",
+    "canonicalUrl": null,
+    "ogImage": null
+  }
+}

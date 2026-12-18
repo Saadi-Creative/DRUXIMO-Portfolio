@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F2F5F1" />
+    <meta
+      name="description"
+      content="Professional talking-head and short-form video editing for creators, YouTubers, and personal brands."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Druximo — Talking-Head Video Editor for YouTube & Shorts" />
+    <meta
+      property="og:description"
+      content="Professional talking-head and short-form video editing for creators, YouTubers, and personal brands."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Druximo — Talking-Head Video Editor for YouTube & Shorts" />
+    <meta
+      name="twitter:description"
+      content="Professional talking-head and short-form video editing for creators, YouTubers, and personal brands."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Druximo — Talking-Head Video Editor for YouTube & Shorts</title>
+    <script id="druximo-json-ld" type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"DRUXIMO","jobTitle":"Talking-Head & Short-Form Video Editor","description":"Professional talking-head and short-form video editing for creators, YouTubers, and personal brands.","knowsAbout":["Adobe Premiere Pro","DaVinci Resolve","Photoshop","YouTube video editing","Short-form editing","Talking-head editing","Social media editing","Color grading","Sound design","Captions and subtitles","B-roll editing","Storytelling and pacing"]}
+    </script>
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('druximo-theme')
+          document.documentElement.dataset.theme =
+            saved === 'amber' || saved === 'coral' || saved === 'navy-amber'
+              ? 'navy-amber'
+              : 'forest'
+        } catch {
+          document.documentElement.dataset.theme = 'forest'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
